@@ -1,0 +1,29 @@
+========================================
+EVENTO UNIVERSITARIO
+========================================
+ID: E001
+Titulo: Jornada de Programacion
+Costo base: $10000.0
+Gratuito: false
+
+Sala:
+ID Sala: 1
+Nombre: Sala de Informatica
+
+Costo estimado: $18150.0
+
+ACTIVIDADES:
+Actividad 101 - Introduccion a Java - Tipo: Charla
+  Cupo maximo: 30
+  Inscriptos: 2
+  Legajo: 1001 - Nombre: Juan Perez - Fecha: 2026-08-27 - Estado: ACTIVA
+  Legajo: 1002 - Nombre: Maria Gonzalez - Fecha: 2026-08-27 - Estado: ACTIVA
+Actividad 102 - Programacion Orientada a Objetos - Tipo: Taller
+  Cupo maximo: 25
+  Inscriptos: 2
+  Legajo: 1002 - Nombre: Maria Gonzalez - Fecha: 2026-08-27 - Estado: ACTIVA
+  Legajo: 1003 - Nombre: Pedro Rodriguez - Fecha: 2026-08-27 - Estado: ACTIVA
+
+========================================
+Total de eventos creados: 1
+========================================
